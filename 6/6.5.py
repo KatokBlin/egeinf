@@ -13,7 +13,7 @@ rt(90)
 fd(8*m)
 lt(90)
 pd()
-for i in range(9):
+for i in range(4):
     fd(93*m)
     rt(90)
     fd(97*m)
